@@ -13,6 +13,16 @@
       content="Computer, project, database, backend,
     studies, store, TechByte" />
     <meta name="author" content="TechByte" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="TechByte" />
+    <meta property="og:title" content="{{ $pageTitle }}" />
+    <meta property="og:description" content="Computers, laptops and components in the TechByte demo shop, with a cart and an admin panel." />
+    <meta property="og:url" content="{{ url()->current() }}" />
+    <meta property="og:image" content="{{ asset('og-image.jpg') }}" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="The home page of the TechByte shop: a banner with gaming computers under the search and the menu" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="copyright" content="TechByte" />
 
     <!--
