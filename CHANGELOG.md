@@ -5,6 +5,8 @@ What changed for the people who use the project. Versions follow [SemVer](https:
 ## Unreleased
 
 - Shared links have a new picture: the page itself above a band with the logo, the name and the address.
+- Six products no longer cost more than their crossed-out old price; the two prices were the wrong way round.
+- The ASUS Vivobook, the Acer Chromebook and the silver Dell Inspiron show their own photos. A migration corrects a database that was seeded earlier.
 
 ## 3.2 (2026-12-25)
 

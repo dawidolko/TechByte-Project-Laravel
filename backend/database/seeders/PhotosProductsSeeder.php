@@ -140,37 +140,32 @@ class PhotosProductsSeeder extends Seeder
         [
             'ID' => '25',
             'PRODUCTS_ID' => '13',
-            'PATH' => 'laptop4v1.webp',
+            'PATH' => 'laptop8v1.webp',
         ],
         [
             'ID' => '26',
             'PRODUCTS_ID' => '13',
-            'PATH' => 'laptop4v2.webp',
+            'PATH' => 'laptop8v2.webp',
         ],
         [
             'ID' => '27',
             'PRODUCTS_ID' => '13',
-            'PATH' => 'laptop4v3.webp',
+            'PATH' => 'laptop8v3.webp',
         ],
         [
             'ID' => '28',
             'PRODUCTS_ID' => '13',
-            'PATH' => 'laptop4v4.webp',
+            'PATH' => 'laptop8v4.webp',
         ],
         [
             'ID' => '29',
             'PRODUCTS_ID' => '13',
-            'PATH' => 'laptop4v5.webp',
+            'PATH' => 'laptop8v5.webp',
         ],
         [
             'ID' => '30',
             'PRODUCTS_ID' => '13',
-            'PATH' => 'laptop4v6.webp',
-        ],
-        [
-            'ID' => '31',
-            'PRODUCTS_ID' => '13',
-            'PATH' => 'laptop4v7.webp',
+            'PATH' => 'laptop8v6.webp',
         ],
         [
             'ID' => '32',
@@ -205,57 +200,57 @@ class PhotosProductsSeeder extends Seeder
         [
             'ID' => '38',
             'PRODUCTS_ID' => '15',
-            'PATH' => 'laptop7v1.webp',
+            'PATH' => 'laptop9v1.webp',
         ],
         [
             'ID' => '39',
             'PRODUCTS_ID' => '15',
-            'PATH' => 'laptop7v2.webp',
+            'PATH' => 'laptop9v2.jpg',
         ],
         [
             'ID' => '40',
             'PRODUCTS_ID' => '15',
-            'PATH' => 'laptop7v3.webp',
+            'PATH' => 'laptop9v3.webp',
         ],
         [
             'ID' => '41',
             'PRODUCTS_ID' => '15',
-            'PATH' => 'laptop7v4.webp',
+            'PATH' => 'laptop9v4.jpg',
         ],
         [
             'ID' => '42',
             'PRODUCTS_ID' => '15',
-            'PATH' => 'laptop7v5.webp',
+            'PATH' => 'laptop9v5.jpg',
         ],
         [
             'ID' => '43',
-            'PRODUCTS_ID' => '16',
-            'PATH' => 'laptop8v1.webp',
+            'PRODUCTS_ID' => '15',
+            'PATH' => 'laptop9v6.webp',
         ],
         [
             'ID' => '44',
             'PRODUCTS_ID' => '16',
-            'PATH' => 'laptop8v2.webp',
+            'PATH' => 'laptop7v1.webp',
         ],
         [
             'ID' => '45',
             'PRODUCTS_ID' => '16',
-            'PATH' => 'laptop8v3.webp',
+            'PATH' => 'laptop7v2.webp',
         ],
         [
             'ID' => '46',
             'PRODUCTS_ID' => '16',
-            'PATH' => 'laptop8v4.webp',
+            'PATH' => 'laptop7v3.webp',
         ],
         [
             'ID' => '47',
             'PRODUCTS_ID' => '16',
-            'PATH' => 'laptop8v5.webp',
+            'PATH' => 'laptop7v4.webp',
         ],
         [
             'ID' => '48',
             'PRODUCTS_ID' => '16',
-            'PATH' => 'laptop8v6.webp',
+            'PATH' => 'laptop7v5.webp',
         ],
         [
             'ID' => '49',

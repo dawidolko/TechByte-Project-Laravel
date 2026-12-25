@@ -112,10 +112,10 @@ class ProductsSeeder extends Seeder
             [
                 'ID' => 6,
                 'NAME' => 'Set Z6 | Intel I5-14600KF, RX 7900 GRE 16GB, 16GB DDR5, 500GB SSD, 700W, ARX 500 ARGB',
-                'PRICE' => 732.0,
+                'PRICE' => 650.0,
                 'QUANTITIES_AVAILABLE' => 3,
                 'SALE_ID' => null,
-                'OLD_PRICE' => 650.0,
+                'OLD_PRICE' => 732.0,
                 'DESCRIPTION' => '<h3>Why Choose a Ready-Made Computer Set?</h2>
                 <p>For individuals lacking technical expertise or the desire to select and assemble components themselves, a ready-made computer set offers an ideal solution. However, its important to be cautious, as ready-made products can sometimes lead to disappointment for inexperienced users. They may be attracted by low prices but unknowingly receive components of poor quality or outdated technology, hindering future expansion or upgrades.</p>
                 <h3>Our Experience, Your Confidence</h2>
@@ -191,10 +191,10 @@ class ProductsSeeder extends Seeder
             [
                 'ID' => 11,
                 'NAME' => 'HP 255 G9 Ryzen 5-5625U/16GB/512/Win11',
-                'PRICE' => 1578.0,
+                'PRICE' => 1536.0,
                 'QUANTITIES_AVAILABLE' => 2,
                 'SALE_ID' => null,
-                'OLD_PRICE' => 1536.0,
+                'OLD_PRICE' => 1578.0,
                 'DESCRIPTION' => '<h3>HP 255 G9 Ryzen 5-5625U/16GB/512/Win11</h3>
                 <p>Experience seamless performance and reliable computing with the HP 255 G9 laptop. Powered by the efficient Ryzen 5-5625U processor, this laptop offers impressive speed and responsiveness for both work and entertainment.</p>
                 <p>With 16GB of RAM, multitasking becomes effortless, allowing you to run multiple applications simultaneously without any slowdowns. The spacious 512GB SSD provides ample storage space for your files, documents, and multimedia content while ensuring fast data access and quick boot-up times.</p>
@@ -205,10 +205,10 @@ class ProductsSeeder extends Seeder
             [
                 'ID' => 12,
                 'NAME' => 'MSI Thin GF63 i5-12450H/16GB/512 RTX2050 144Hz',
-                'PRICE' => 1294.0,
+                'PRICE' => 1242.0,
                 'QUANTITIES_AVAILABLE' => 3,
                 'SALE_ID' => null,
-                'OLD_PRICE' => 1242.0,
+                'OLD_PRICE' => 1294.0,
                 'DESCRIPTION' => '<h3>MSI Thin GF63 i5-12450H/16GB/512 RTX2050 144Hz</h3>
                 <p>Unleash the power of portable gaming with the MSI Thin GF63 laptop. Featuring the latest Intel Core i5-12450H processor, this laptop delivers exceptional performance for gaming, content creation, and multitasking.</p>
                 <p>Equipped with 16GB of DDR4 RAM, the MSI Thin GF63 ensures smooth and responsive performance, allowing you to run multiple applications simultaneously without any lag. The 512GB SSD provides ample storage space for your games, media files, and software, while offering lightning-fast data transfer speeds.</p>
@@ -1313,10 +1313,10 @@ class ProductsSeeder extends Seeder
             [
                 'ID' => 65,
                 'NAME' => 'Sapphire Radeon RX 7800 XT PURE 16GB GDDR6',
-                'PRICE' => 585.0,
+                'PRICE' => 535.0,
                 'QUANTITIES_AVAILABLE' => 8,
                 'SALE_ID' => null,
-                'OLD_PRICE' => 535.0,
+                'OLD_PRICE' => 585.0,
                 'DESCRIPTION' => '<h2>Elevate Your Gaming Experience</h2>
                 <p>Experience next-level gaming performance with the Sapphire Radeon RX 7800 XT PURE graphics card. Designed for gamers who demand the best, this GPU is equipped with 16GB of GDDR6 memory and advanced features to deliver smooth, immersive gaming experiences.</p>
                 <h2>Powerful Performance</h2>
@@ -1341,10 +1341,10 @@ class ProductsSeeder extends Seeder
             [
                 'ID' => 66,
                 'NAME' => 'ASUS GeForce RTX 4090 ROG Strix Gaming White 24GB GDDR6X',
-                'PRICE' => 2000.0,
+                'PRICE' => 1950.0,
                 'QUANTITIES_AVAILABLE' => 9,
                 'SALE_ID' => null,
-                'OLD_PRICE' => 1950.0,
+                'OLD_PRICE' => 2000.0,
                 'DESCRIPTION' => '<h2>Elevate Your Gaming Experience</h2>
                 <p>Experience unparalleled gaming performance with the ASUS GeForce RTX 4090 ROG Strix Gaming White graphics card. Featuring a stunning white design, advanced cooling technology, and 24GB of GDDR6X memory, this GPU is engineered to deliver uncompromising performance for the most demanding gamers and enthusiasts.</p>
 
@@ -1990,10 +1990,10 @@ class ProductsSeeder extends Seeder
             [
                 'ID' => 89,
                 'NAME' => 'Thermaltake Litepower II Black 550W',
-                'PRICE' => 80.0,
+                'PRICE' => 70.0,
                 'QUANTITIES_AVAILABLE' => 4,
                 'SALE_ID' => null,
-                'OLD_PRICE' => 70.0,
+                'OLD_PRICE' => 80.0,
                 'DESCRIPTION' => '<h2>Thermaltake Litepower II Black 550W Power Supply</h2>
                 <p>The Thermaltake Litepower II Black 550W power supply is a reliable and efficient solution for powering your desktop computer. With its stable performance, high-quality components, and sleek design, it provides the essential power your system needs for everyday computing tasks.</p>
                 <h2>Stable and Reliable Performance</h2>
