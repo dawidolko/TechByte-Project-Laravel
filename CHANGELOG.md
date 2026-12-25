@@ -4,6 +4,14 @@ What changed for the people who use the project. Versions follow [SemVer](https:
 
 ## Unreleased
 
+## 3.2 (2026-12-25)
+
+Search engines and shared links now see what each page is about.
+
+- Every page of the shop and every product has its own title, description and heading.
+- Shared links show a picture card.
+- The support button hides while the accessibility panel is open, so the two no longer stand on each other.
+
 ## 3.1 (2026-12-07)
 
 TechByte gets a production stack with server deployment, Laravel 12, an accessibility panel and support links, plus fixes that let employees and customers sign in.
