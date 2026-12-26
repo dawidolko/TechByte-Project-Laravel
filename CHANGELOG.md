@@ -2,7 +2,9 @@
 
 What changed for the people who use the project. Versions follow [SemVer](https://semver.org).
 
-## Unreleased
+## 3.3 (2026-12-26)
+
+Corrected prices and photos of products, and new pictures for shared links.
 
 - Shared links have a new picture: the page itself above a band with the logo, the name and the address.
 - Six products no longer cost more than their crossed-out old price; the two prices were the wrong way round.
