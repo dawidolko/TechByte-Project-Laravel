@@ -75,10 +75,6 @@
         </div>
       </div>
 
-      <!--
-    - CATEGORY
-  -->
-
       <div class="category">
         <div class="container">
           <div class="category-item-container has-scrollbar">
@@ -292,9 +288,6 @@
         </div>
       </div>
 
-      <!--
-          - SIDEBAR
-        -->
       <div class="barside">
         <div class="sidebar has-scrollbar" data-mobile-menu="sidebar">
           <div class="sidebar-category">
@@ -527,10 +520,6 @@
           </div>
         </div>
       </div>
-      {{--
-        ! ! ! SUBPAGE SECTION !!!
-      --}}
-
       <div id="imageOverlay" class="image-overlay" style="display: none">
         <span class="close-btn">&times;</span>
         <img class="overlay-image" src="" alt="Powiększone zdjęcie" />
@@ -616,10 +605,6 @@
         </div>
       </div>
 
-      <!-- 
-        PRODUCT GRID CASE
-       -->
-
       <div class="container new-conti category-section" id="cases">
         <div class="product-main">
           <h2 class="title">Cases</h2>
@@ -692,10 +677,6 @@
         </div>
       </div>
 
-      <!-- 
-        PRODUCT GRID GRAPHICS
-       -->
-
       <div class="container new-conti category-section" id="graphics">
         <div class="product-main">
           <h2 class="title">Graphics</h2>
@@ -767,10 +748,6 @@
           </div>
         </div>
       </div>
-
-      <!-- 
-        PRODUCT GRID MEMORY RAM
-       -->
 
       <div class="container new-conti category-section" id="memoryRam">
         <div class="product-main">
@@ -845,10 +822,6 @@
         </div>
       </div>
 
-      <!-- 
-        PRODUCT GRID COOLING
-       -->
-
       <div class="container new-conti category-section" id="cooling">
         <div class="product-main">
           <h2 class="title">Cooling</h2>
@@ -920,10 +893,6 @@
           </div>
         </div>
       </div>
-
-      <!-- 
-        PRODUCT GRID FANS
-       -->
 
       <div class="container new-conti category-section" id="fans">
         <div class="product-main">
@@ -997,10 +966,6 @@
         </div>
       </div>
 
-      <!-- 
-        PRODUCT GRID POWERSUPPLY
-       -->
-
       <div class="container new-conti category-section" id="powerSupply">
         <div class="product-main">
           <h2 class="title">Power Supply</h2>
@@ -1072,10 +1037,6 @@
           </div>
         </div>
       </div>
-
-      <!-- 
-        PRODUCT GRID MOTHERBOARDS
-       -->
 
       <div class="container new-conti category-section" id="motherboards">
         <div class="product-main">
@@ -1149,10 +1110,6 @@
         </div>
       </div>
 
-      <!-- 
-        PRODUCT GRID PROCESSORS
-       -->
-
       <div class="container new-conti category-section" id="processors">
         <div class="product-main">
           <h2 class="title">Processors</h2>
@@ -1225,10 +1182,6 @@
         </div>
       </div>
 
-      <!-- 
-        PRODUCT GRID DISKS
-       -->
-
       <div class="container new-conti category-section" id="disks">
         <div class="product-main">
           <h2 class="title">Disks</h2>
@@ -1299,17 +1252,9 @@
           </div>
         </div>
       </div>
-           <!--
-        - TESTIMONIALS, CTA & SERVICE
-      -->
-  
       <div>
         <div class="container">
           <div class="testimonials-box">
-            <!--
-            - TESTIMONIALS
-          -->
-
             <div class="testimonial">
               <h2 class="title">testimonial</h2>
 
@@ -1340,10 +1285,6 @@
               </div>
             </div>
 
-            <!--
-            - CTA
-          -->
-
             <div class="cta-container">
               <img
                 src="{{ asset('storage/img/banners/BannerComain2.webp') }}"
@@ -1360,10 +1301,6 @@
                 <button class="cta-btn">Shop now</button>
               </a>
             </div>
-
-            <!--
-            - SERVICE
-          -->
 
             <div class="service">
               <h2 class="title">Our Services</h2>
@@ -1432,9 +1369,6 @@
     </main>
     @include('shared.footerComponents')
 
-    <!--
-    - custom js link
-    -->
     <script src="{{ asset('js/script.js') }}"></script>
     <script src="{{ asset('js/counterCart.js') }}"></script>
     <script src="{{ asset('js/changeTheLanguage.js') }}"></script>

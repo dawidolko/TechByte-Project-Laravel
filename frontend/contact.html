@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!-- The contact page. Its form is an example and sends nothing to a server. -->
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -20,23 +21,13 @@
     <meta name="author" content="TechByte" />
     <meta name="copyright" content="TechByte" />
 
-    <!--
-    - favicon
-  -->
-
     <link
       rel="shortcut icon"
       href="assets/images/logo/Logo2.webp"
       type="image/x-icon" />
 
-    <!--
-    - custom css link
-  -->
     <link rel="stylesheet" href="assets/css/contactStyle.css" />
 
-    <!--
-    - google font link
-  -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -50,10 +41,6 @@
 
   <body>
     <div class="overlay" data-overlay></div>
-
-    <!--
-    - MODAL
-  -->
 
     <div class="modal" data-modal>
       <div class="modal-close-overlay" data-modal-overlay></div>
@@ -95,10 +82,6 @@
       </div>
     </div>
 
-    <!--
-    - NOTIFICATION TOAST
-  -->
-
     <div class="notification-toast" data-toast>
       <button class="toast-close-btn" data-toast-close>
         <ion-icon name="close-outline"></ion-icon>
@@ -120,10 +103,6 @@
         <p class="toast-meta"><time datetime="PT2M">2 Minutes</time> ago</p>
       </div>
     </div>
-
-    <!--
-    - HEADER
-  -->
 
     <header>
       <div class="header-top">
@@ -679,14 +658,7 @@
       </nav>
     </header>
 
-    <!--
-    - MAIN
-  -->
-
     <main>
-      <!--
-          - SIDEBAR
-        -->
       <div class="barside">
         <div class="sidebar has-scrollbar" data-mobile-menu="sidebar">
           <div class="sidebar-category">
@@ -1021,16 +993,11 @@
         </div>
       </div>
 
-      <!--
-            - CONTACT US
-          -->
-
       <div class="container new-conti">
         <section id="contact-techbyte">
           <h1 class="section-header-techbyte">Contact</h1>
 
           <div class="contact-wrapper-techbyte">
-            <!-- Contact Form -->
             <form
               id="contact-form-techbyte"
               class="form-horizontal-techbyte"
@@ -1073,7 +1040,6 @@
               </button>
             </form>
 
-            <!-- Contact Information -->
             <div class="direct-contact-container-techbyte">
               <ul class="contact-list-techbyte">
                 <li class="list-item-techbyte">
@@ -1130,10 +1096,6 @@
       <div>
         <div class="container">
           <div class="testimonials-box">
-            <!--
-            - TESTIMONIALS
-          -->
-
             <div class="testimonial">
               <h2 class="title">testimonial</h2>
 
@@ -1164,10 +1126,6 @@
               </div>
             </div>
 
-            <!--
-            - CTA
-          -->
-
             <div class="cta-container">
               <img
                 src="assets/images/banners/BannerComain2.webp"
@@ -1184,10 +1142,6 @@
                 <button class="cta-btn">Shop now</button>
               </a>
             </div>
-
-            <!--
-            - SERVICE
-          -->
 
             <div class="service">
               <h2 class="title">Our Services</h2>
@@ -1253,13 +1207,7 @@
         </div>
       </div>
 
-      <!--
-      - BLOG
-    --></main>
-
-    <!--
-    - FOOTER
-  -->
+      </main>
 
     <footer>
       <div class="footer-category">
@@ -1519,9 +1467,6 @@
       </div>
     </footer>
 
-    <!--
-    - custom js link
-  -->
     <script src="assets/js/script.js"></script>
     <script src="./assets/js/counterCart.js"></script>
     <script src="assets/js/changeTheLanguage.js"></script>
@@ -1532,18 +1477,13 @@
           .querySelector("#contact-form-techbyte")
           .addEventListener("submit", function (e) {
             e.preventDefault();
-            // Here you would typically handle the form submission, such as using fetch or XMLHttpRequest to send the data to a server
-            alert("Message sent!"); // Placeholder action
+            alert("Message sent!");
 
-            // Reset the form after submission
             this.reset();
           });
       });
     </script>
 
-    <!--
-    - ionicon link
-  -->
     <script
       type="module"
       src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>

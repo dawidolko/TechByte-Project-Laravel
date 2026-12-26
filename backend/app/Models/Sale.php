@@ -1,5 +1,8 @@
 <?php
 
+/* getDiscountAmountAttribute: The other models expose columns under lowercase names, so a view reaching for
+   `$sale->discount_amount` got null instead of the amount. */
+
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Factories\HasFactory;
@@ -15,10 +18,6 @@ class Sale extends Model
         'DISCOUNT_AMOUNT', 'START_DATE', 'END_DATE'
     ];
 
-    /*
-     * The other models expose columns under lowercase names, so a view reaching
-     * for `$sale->discount_amount` got null instead of the amount.
-     */
     public function getDiscountAmountAttribute()
     {
         return $this->attributes['DISCOUNT_AMOUNT'] ?? null;

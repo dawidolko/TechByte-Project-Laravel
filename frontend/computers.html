@@ -1,4 +1,7 @@
 <!DOCTYPE html>
+<!-- The page of the computers. The section named in the hash of the address is open, or "Show all" without one. The
+     hash loses its # first, because the selector needs a plain id. The eye of a card opens its picture enlarged;
+     a click beside the picture closes it. -->
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -20,23 +23,13 @@
     <meta name="author" content="TechByte" />
     <meta name="copyright" content="TechByte" />
 
-    <!--
-    - favicon
-  -->
-
     <link
       rel="shortcut icon"
       href="assets/images/logo/Logo2.webp"
       type="image/x-icon" />
 
-    <!--
-    - custom css link
-  -->
     <link rel="stylesheet" href="assets/css/computersStyle.css" />
 
-    <!--
-    - google font link
-  -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -47,10 +40,6 @@
 
   <body>
     <div class="overlay" data-overlay></div>
-
-    <!--
-    - MODAL
-  -->
 
     <div class="modal" data-modal>
       <div class="modal-close-overlay" data-modal-overlay></div>
@@ -92,10 +81,6 @@
       </div>
     </div>
 
-    <!--
-    - NOTIFICATION TOAST
-  -->
-
     <div class="notification-toast" data-toast>
       <button class="toast-close-btn" data-toast-close>
         <ion-icon name="close-outline"></ion-icon>
@@ -117,10 +102,6 @@
         <p class="toast-meta"><time datetime="PT2M">2 Minutes</time> ago</p>
       </div>
     </div>
-
-    <!--
-    - HEADER
-  -->
 
     <header>
       <div class="header-top">
@@ -678,15 +659,7 @@
       </nav>
     </header>
 
-    <!--
-    - MAIN
-  -->
-
     <main>
-      <!--
-      - BANNER
-    -->
-
       <div class="banner">
         <div class="container">
           <div class="slider-container has-scrollbar">
@@ -706,10 +679,6 @@
                   </div>
                   <p class="banner-title1">your computers</p>
                 </div>
-
-                <!-- <h2 class="banner-title">custom-made computers</h2>
-
-              <p class="banner-text">starting at &dollar; <b>1000</b>.00</p> -->
 
                 <a href="laptops.html" class="banner-btn">Shop now</a>
               </div>
@@ -759,10 +728,6 @@
           </div>
         </div>
       </div>
-
-      <!--
-    - CATEGORY
-  -->
 
       <div class="category">
         <div class="container">
@@ -847,9 +812,6 @@
         </div>
       </div>
 
-      <!--
-          - SIDEBAR
-        -->
       <div class="barside">
         <div class="sidebar has-scrollbar" data-mobile-menu="sidebar">
           <div class="sidebar-category">
@@ -1173,10 +1135,6 @@
           </div>
         </div>
       </div>
-
-      <!-- 
-        PRODUCT GRID all
-       -->
 
        <div id="imageOverlay" class="image-overlay" style="display: none;">
         <span class="close-btn">&times;</span>
@@ -1864,10 +1822,6 @@
       </div>
       </div>
 
-          <!-- 
-        PRODUCT GRID gaming
-       -->
-
        <div class="container new-conti category-section" id="gaming">
         <div class="product-main">
           <h2 class="title">Computers Gaming</h2>
@@ -2175,10 +2129,6 @@
       </div>
       </div>
 
-           <!-- 
-        PRODUCT GRID learning
-       -->
-
        <div class="container new-conti category-section" id="learning">
         <div class="product-main">
           <h2 class="title">Computers Learning</h2>
@@ -2412,10 +2362,6 @@
       </div>
       </div>
 
-           <!-- 
-        PRODUCT GRID office
-       -->
-
        <div class="container new-conti category-section" id="office">
         <div class="product-main">
           <h2 class="title">Computers Office</h2>
@@ -2580,10 +2526,6 @@
       <div>
         <div class="container">
           <div class="testimonials-box">
-            <!--
-            - TESTIMONIALS
-          -->
-
             <div class="testimonial">
               <h2 class="title">testimonial</h2>
 
@@ -2614,10 +2556,6 @@
               </div>
             </div>
 
-            <!--
-            - CTA
-          -->
-
             <div class="cta-container">
               <img
                 src="assets/images/banners/BannerComain2.webp"
@@ -2634,10 +2572,6 @@
                 <button class="cta-btn">Shop now</button>
               </a>
             </div>
-
-            <!--
-            - SERVICE
-          -->
 
             <div class="service">
               <h2 class="title">Our Services</h2>
@@ -2703,13 +2637,7 @@
         </div>
       </div>
 
-      <!--
-      - BLOG
-    --></main>
-
-    <!--
-    - FOOTER
-  -->
+      </main>
 
     <footer>
       <div class="footer-category">
@@ -2965,9 +2893,6 @@
       </div>
     </footer>
 
-    <!--
-    - custom js link
-  -->
     <script src="assets/js/script.js"></script>
     <script src="./assets/js/counterCart.js"></script>
     <script src="assets/js/changeTheLanguage.js"></script>
@@ -2984,9 +2909,6 @@
             section.style.display = 'none';
           });
       
-          /*
-           * Show the selected section, using the value from data-category or the URL hash
-           */
           const sectionToShow = document.querySelector(category);
           if (sectionToShow) {
             sectionToShow.style.display = 'block';
@@ -3002,19 +2924,10 @@
           });
         });
       
-        /*
-         * Check whether the URL has a hash and use it to open the matching section
-         */
         const currentHash = window.location.hash;
         if (currentHash) {
-          /*
-           * Remove '#' from currentHash, because the CSS selector requires a plain ID
-           */
           showSection(currentHash);
         } else {
-          /*
-           * Open the "Show all" section by default when the URL has no hash
-           */
           showSection('#all');
         }
       });
@@ -3030,33 +2943,18 @@
           overlay.querySelector('.overlay-image').src = imgSrc;
         }
 
-        /*
-         * Listen for clicks on every 'eye-outline' button
-         */
         document.querySelectorAll('.magnification').forEach(button => {
           button.addEventListener('click', function(event) {
-            /*
-             * Find the closest image and get its source
-             */
             const imgSrc = this.closest('.showcase-banner').querySelector('.product-img.default').src;
             showOverlayImage(imgSrc);
-            /*
-             * Stop propagation so the click on the button does not close the overlay at once
-             */
             event.stopPropagation();
           });
         });
 
-        /*
-         * Close the overlay when the X is clicked
-         */
         document.querySelector('.image-overlay .close-btn').addEventListener('click', function() {
           overlay.style.display = 'none';
         });
 
-        /*
-         * Close the overlay when clicking outside the image
-         */
         overlay.addEventListener('click', function(event) {
           if (event.target === overlay) {
             overlay.style.display = 'none';
@@ -3066,9 +2964,6 @@
     </script>
     <script>
       document.addEventListener('DOMContentLoaded', function() {
-        /*
-         * Rotates both product images
-         */
         function rotateImages(showcaseBanner, rotation) {
           const images = showcaseBanner.querySelectorAll('img');
           images.forEach(img => {
@@ -3089,9 +2984,6 @@
       </script>
   
       
-  <!--
-    - ionicon link
-  -->
   <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
     <script
       type="module"

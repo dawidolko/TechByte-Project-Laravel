@@ -1,5 +1,9 @@
 <?php
 
+/* sale: The key must be given explicitly. Eloquent would guess `sale_id` and then look for that name in the
+   model's attributes array - which holds the key `SALE_ID`, so the relation always came back empty, even
+   though `whereHas('sale')` (plain SQL, case-insensitive) let the product through. */
+
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
@@ -133,12 +137,6 @@ class Products extends Model
         return $opinions;
     }
 
-    /*
-     * The key must be given explicitly. Eloquent would guess `sale_id` and then
-     * look for that name in the model's attributes array - which holds the key
-     * `SALE_ID`, so the relation always came back empty, even though
-     * `whereHas('sale')` (plain SQL, case-insensitive) let the product through.
-     */
     public function sale()
     {
         return $this->belongsTo(Sale::class, 'SALE_ID');

@@ -1,5 +1,9 @@
 <?php
 
+/* $produktyPromocyjne: `whereHas('productsCategories')` is not decoration: the view builds the link via
+   `route($produkt->productsCategories->first()->category_name)`, so a sale product without a category ended
+   in a 500 error. */
+
 namespace App\Http\Controllers;
 use App\Models\Products;
 
@@ -8,11 +12,6 @@ class MainController extends Controller
 {
     public function index()
     {
-        /*
-         * `whereHas('productsCategories')` is not decoration: the view builds the link
-         * via `route($produkt->productsCategories->first()->category_name)`, so a sale
-         * product without a category ended in a 500 error.
-         */
         $produktyPromocyjne = Products::whereHas('sale')
             ->whereHas('productsCategories')
             ->with(['sale', 'photosProducts', 'productsCategories'])

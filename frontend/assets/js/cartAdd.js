@@ -28,7 +28,6 @@ function addToCart(element) {
 
   localStorage.setItem("cart", JSON.stringify(cart));
   displayCartItems();
-  // showNotification("Product added to cart", "green");
 }
 
 document.addEventListener("DOMContentLoaded", () => {

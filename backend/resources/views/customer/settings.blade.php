@@ -215,10 +215,6 @@
         </div>
       </div>
 
-      {{--
-        ! ! !SUBPAGE SECTION ! ! !
-      --}}
-
       @if (Auth::check())
           <div class="container mt-5 mb-5 marginbig">
               @include('shared.session-error')
@@ -229,9 +225,6 @@
                   </div>
               </div>
 
-              {{--
-                Address and city change section
-              --}}
               <div class="container mt-5 mb-5">
                   <div class="row d-flex justify-content-center">
                       <div class="col-md-6">
@@ -251,7 +244,6 @@
               
                           <form method="POST" action="{{ route('customer.updateSettings') }}" class="needs-validation" novalidate>
                             @csrf
-                            {{-- @method('PUT') --}}
 
                             <div class="form-group mb-3">
                                 <label for="NAME" class="form-label">First Name</label>
@@ -282,15 +274,11 @@
                   </div>
               </div>
 
-              {{--
-                Password change section
-              --}}
               <div class="container mt-5 mb-5">
                 <div class="row d-flex justify-content-center">
                   <div class="col-md-6">
                     <form method="POST" action="{{ route('customer.change_password') }}" class="needs-validation" novalidate>
                       @csrf
-                      {{-- @method('PUT') --}}
                       <div class="form-group mb-3">
                           <label for="current_password" class="form-label">Current Password</label>
                           <input id="current_password" name="current_password" type="password" class="form-control" required>
@@ -318,17 +306,9 @@
         </div>
     @endif
 
-         <!--
-        - TESTIMONIALS, CTA & SERVICE
-      -->
-  
       <div>
         <div class="container">
           <div class="testimonials-box">
-            <!--
-            - TESTIMONIALS
-          -->
-
             <div class="testimonial">
               <h2 class="title">testimonial</h2>
 
@@ -359,10 +339,6 @@
               </div>
             </div>
 
-            <!--
-            - CTA
-          -->
-
             <div class="cta-container">
               <img
                 src="{{ asset('storage/img/banners/BannerComain2.webp') }}"
@@ -379,10 +355,6 @@
                 <button class="cta-btn">Shop now</button>
               </a>
             </div>
-
-            <!--
-            - SERVICE
-          -->
 
             <div class="service">
               <h2 class="title">Our Services</h2>
@@ -451,9 +423,6 @@
     </main>
     @include('shared.footer')
 
-    <!--
-    - custom js link
-    -->
     <script src="{{ asset('js/script.js') }}"></script>
     <script src="{{ asset('js/changeTheLanguage.js') }}"></script>
     <script src="{{ asset('js/counterCart.js') }}"></script>

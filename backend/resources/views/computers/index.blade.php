@@ -7,10 +7,6 @@
   <body>
     @include('shared.navbarComputers')
     <main>
-        <!--
-      - BANNER
-    -->
-
     <div class="banner">
       <div class="container">
         <div class="slider-container has-scrollbar">
@@ -78,10 +74,6 @@
         </div>
       </div>
     </div>
-
-    <!--
-  - CATEGORY
--->
 
     <div class="category">
       <div class="container">
@@ -166,9 +158,6 @@
       </div>
     </div>
 
-    <!--
-        - SIDEBAR
-      -->
     <div class="barside">
       <div class="sidebar has-scrollbar" data-mobile-menu="sidebar">
         <div class="sidebar-category">
@@ -397,10 +386,6 @@
         </div>
       </div>
     </div>
-      {{--
-        ! ! ! SUBPAGE SECTION ! ! !
-      --}}
-
       <div id="imageOverlay" class="image-overlay" style="display: none;">
         <span class="close-btn">&times;</span>
         <img class="overlay-image" src="" alt="Powiększone zdjęcie">
@@ -486,10 +471,6 @@
       </div>
       </div>
 
-          <!-- 
-        PRODUCT GRID gaming
-       -->
-
        <div class="container new-conti category-section" id="gaming">
         <div class="product-main">
           <h2 class="title">Computers Gaming</h2>
@@ -562,10 +543,6 @@
       </div>
       </div>
 
-           <!-- 
-        PRODUCT GRID learning
-       -->
-
        <div class="container new-conti category-section" id="learning">
         <div class="product-main">
           <h2 class="title">Computers Learning</h2>
@@ -636,10 +613,6 @@
         </div>
       </div>
       </div>
-
-           <!-- 
-        PRODUCT GRID office
-       -->
 
        <div class="container new-conti category-section" id="office">
         <div class="product-main">
@@ -714,17 +687,9 @@
       </div>
 
 
-           <!--
-        - TESTIMONIALS, CTA & SERVICE
-      -->
-  
       <div>
         <div class="container">
           <div class="testimonials-box">
-            <!--
-            - TESTIMONIALS
-          -->
-
             <div class="testimonial">
               <h2 class="title">testimonial</h2>
 
@@ -755,10 +720,6 @@
               </div>
             </div>
 
-            <!--
-            - CTA
-          -->
-
             <div class="cta-container">
               <img
                 src="{{ asset('storage/img/banners/BannerComain2.webp') }}"
@@ -775,10 +736,6 @@
                 <button class="cta-btn">Shop now</button>
               </a>
             </div>
-
-            <!--
-            - SERVICE
-          -->
 
             <div class="service">
               <h2 class="title">Our Services</h2>
@@ -847,9 +804,6 @@
     </main>
     @include('shared.footerComputers')
 
-    <!--
-    - custom js link
-    -->
     <script src="{{ asset('js/script.js') }}"></script>
     <script src="{{ asset('js/counterCart.js') }}"></script>
     <script src="{{ asset('js/changeTheLanguage.js') }}"></script>

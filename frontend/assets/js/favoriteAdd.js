@@ -20,7 +20,6 @@ function addToFavorite(element) {
     favorites.push(product);
     localStorage.setItem("favorites", JSON.stringify(favorites));
     displayFavorites();
-    // showNotification("Product added to favorites", "green");
   } else {
     // showNotification("Product is already in favorites", "blue");
   }

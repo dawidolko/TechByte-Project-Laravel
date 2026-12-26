@@ -1,4 +1,7 @@
 <!DOCTYPE html>
+<!-- The page of the components. The section named in the hash of the address is open, or "Show all" without one. The
+     hash loses its # first, because the selector needs a plain id. The eye of a card opens its picture enlarged;
+     a click beside the picture closes it. -->
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -20,23 +23,13 @@
     <meta name="author" content="TechByte" />
     <meta name="copyright" content="TechByte" />
 
-    <!--
-    - favicon
-  -->
-
     <link
       rel="shortcut icon"
       href="assets/images/logo/Logo2.webp"
       type="image/x-icon" />
 
-    <!--
-    - custom css link
-  -->
     <link rel="stylesheet" href="assets/css/componentsStyle.css" />
 
-    <!--
-    - google font link
-  -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -47,10 +40,6 @@
 
   <body>
     <div class="overlay" data-overlay></div>
-
-    <!--
-    - MODAL
-  -->
 
     <div class="modal" data-modal>
       <div class="modal-close-overlay" data-modal-overlay></div>
@@ -92,10 +81,6 @@
       </div>
     </div>
 
-    <!--
-    - NOTIFICATION TOAST
-  -->
-
     <div class="notification-toast" data-toast>
       <button class="toast-close-btn" data-toast-close>
         <ion-icon name="close-outline"></ion-icon>
@@ -117,10 +102,6 @@
         <p class="toast-meta"><time datetime="PT2M">2 Minutes</time> ago</p>
       </div>
     </div>
-
-    <!--
-    - HEADER
-  -->
 
     <header>
       <div class="header-top">
@@ -714,15 +695,7 @@
       </nav>
     </header>
 
-    <!--
-    - MAIN
-  -->
-
     <main>
-      <!--
-      - BANNER
-    -->
-
       <div class="banner">
         <div class="container">
           <div class="slider-container has-scrollbar">
@@ -742,10 +715,6 @@
                   </div>
                   <p class="banner-title1">your components</p>
                 </div>
-
-                <!-- <h2 class="banner-title">custom-made computers</h2>
-
-              <p class="banner-text">starting at &dollar; <b>1000</b>.00</p> -->
 
                 <a href="laptops.html" class="banner-btn">Shop now</a>
               </div>
@@ -795,10 +764,6 @@
           </div>
         </div>
       </div>
-
-      <!--
-    - CATEGORY
-  -->
 
       <div class="category">
         <div class="container">
@@ -1013,9 +978,6 @@
         </div>
       </div>
 
-      <!--
-          - SIDEBAR
-        -->
       <div class="barside">
         <div class="sidebar has-scrollbar" data-mobile-menu="sidebar">
           <div class="sidebar-category">
@@ -1343,10 +1305,6 @@
           </div>
         </div>
       </div>
-
-      <!-- 
-        PRODUCT GRID all
-       -->
 
       <div id="imageOverlay" class="image-overlay" style="display: none">
         <span class="close-btn">&times;</span>
@@ -4742,7 +4700,6 @@
               </div>
             </div>
 
-            <!-- MEMORY RAM -->
             <div class="showcase">
               <div class="showcase-banner">
                 <img
@@ -7829,10 +7786,6 @@
         </div>
       </div>
 
-      <!-- 
-        PRODUCT GRID CASE
-       -->
-
       <div class="container new-conti category-section" id="cases">
         <div class="product-main">
           <h2 class="title">Cases</h2>
@@ -8478,10 +8431,6 @@
           </div>
         </div>
       </div>
-
-      <!-- 
-        PRODUCT GRID GRAPHICS
-       -->
 
       <div class="container new-conti category-section" id="graphics">
         <div class="product-main">
@@ -9244,10 +9193,6 @@
           </div>
         </div>
       </div>
-
-      <!-- 
-        PRODUCT GRID MEMORY RAM
-       -->
 
       <div class="container new-conti category-section" id="memoryRam">
         <div class="product-main">
@@ -10047,10 +9992,6 @@
         </div>
       </div>
 
-      <!-- 
-        PRODUCT GRID COOLING
-       -->
-
       <div class="container new-conti category-section" id="cooling">
         <div class="product-main">
           <h2 class="title">Cooling</h2>
@@ -10769,10 +10710,6 @@
         </div>
       </div>
 
-      <!-- 
-        PRODUCT GRID FANS
-       -->
-
       <div class="container new-conti category-section" id="fans">
         <div class="product-main">
           <h2 class="title">Fans</h2>
@@ -11419,10 +11356,6 @@
           </div>
         </div>
       </div>
-
-      <!-- 
-        PRODUCT GRID POWERSUPPLY
-       -->
 
       <div class="container new-conti category-section" id="powerSupply">
         <div class="product-main">
@@ -12142,10 +12075,6 @@
           </div>
         </div>
       </div>
-
-      <!-- 
-        PRODUCT GRID MOTHERBOARDS
-       -->
 
       <div class="container new-conti category-section" id="motherboards">
         <div class="product-main">
@@ -12944,10 +12873,6 @@
           </div>
         </div>
       </div>
-
-      <!-- 
-        PRODUCT GRID PROCESSORS
-       -->
 
       <div class="container new-conti category-section" id="processors">
         <div class="product-main">
@@ -13750,10 +13675,6 @@
         </div>
       </div>
 
-      <!-- 
-        PRODUCT GRID DISKS
-       -->
-
       <div class="container new-conti category-section" id="disks">
         <div class="product-main">
           <h2 class="title">Disks</h2>
@@ -14404,10 +14325,6 @@
       <div>
         <div class="container">
           <div class="testimonials-box">
-            <!--
-            - TESTIMONIALS
-          -->
-
             <div class="testimonial">
               <h2 class="title">testimonial</h2>
 
@@ -14438,10 +14355,6 @@
               </div>
             </div>
 
-            <!--
-            - CTA
-          -->
-
             <div class="cta-container">
               <img
                 src="assets/images/banners/BannerComain2.webp"
@@ -14458,10 +14371,6 @@
                 <button class="cta-btn">Shop now</button>
               </a>
             </div>
-
-            <!--
-            - SERVICE
-          -->
 
             <div class="service">
               <h2 class="title">Our Services</h2>
@@ -14527,13 +14436,7 @@
         </div>
       </div>
 
-      <!--
-      - BLOG
-    --></main>
-
-    <!--
-    - FOOTER
-  -->
+      </main>
 
     <footer>
       <div class="footer-category">
@@ -14801,9 +14704,6 @@
       </div>
     </footer>
 
-    <!--
-    - custom js link
-  -->
     <script src="assets/js/script.js"></script>
     <script src="./assets/js/counterCart.js"></script>
     <script src="assets/js/changeTheLanguage.js"></script>
@@ -14820,9 +14720,6 @@
             section.style.display = "none";
           });
 
-          /*
-           * Show the selected section, using the value from data-category or the URL hash
-           */
           const sectionToShow = document.querySelector(category);
           if (sectionToShow) {
             sectionToShow.style.display = "block";
@@ -14838,19 +14735,10 @@
           });
         });
 
-        /*
-         * Check whether the URL has a hash and use it to open the matching section
-         */
         const currentHash = window.location.hash;
         if (currentHash) {
-          /*
-           * Remove '#' from currentHash, because the CSS selector requires a plain ID
-           */
           showSection(currentHash);
         } else {
-          /*
-           * Open the "Show all" section by default when the URL has no hash
-           */
           showSection("#all");
         }
       });
@@ -14865,37 +14753,22 @@
           overlay.querySelector(".overlay-image").src = imgSrc;
         }
 
-        /*
-         * Listen for clicks on every 'eye-outline' button
-         */
         document.querySelectorAll(".magnification").forEach((button) => {
           button.addEventListener("click", function (event) {
-            /*
-             * Find the closest image and get its source
-             */
             const imgSrc = this.closest(".showcase-banner").querySelector(
               ".product-img.default"
             ).src;
             showOverlayImage(imgSrc);
-            /*
-             * Stop propagation so the click on the button does not close the overlay at once
-             */
             event.stopPropagation();
           });
         });
 
-        /*
-         * Close the overlay when the X is clicked
-         */
         document
           .querySelector(".image-overlay .close-btn")
           .addEventListener("click", function () {
             overlay.style.display = "none";
           });
 
-        /*
-         * Close the overlay when clicking outside the image
-         */
         overlay.addEventListener("click", function (event) {
           if (event.target === overlay) {
             overlay.style.display = "none";
@@ -14905,9 +14778,6 @@
     </script>
     <script>
       document.addEventListener("DOMContentLoaded", function () {
-        /*
-         * Rotates both product images
-         */
         function rotateImages(showcaseBanner, rotation) {
           const images = showcaseBanner.querySelectorAll("img");
           images.forEach((img) => {
@@ -14927,9 +14797,6 @@
       });
     </script>
 
-    <!--
-    - ionicon link
-  -->
     <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
     <script
       type="module"

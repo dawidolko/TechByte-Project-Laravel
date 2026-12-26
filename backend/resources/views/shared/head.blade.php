@@ -25,17 +25,11 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="copyright" content="TechByte" />
 
-    <!--
-    - favicon
-    -->
     <link
       rel="shortcut icon"
       href="{{ asset('storage/img/logo/Logo2.webp') }}"
       type="image/x-icon" />
 
-    <!--
-    - google font link
-    -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link

@@ -9,9 +9,6 @@ class Zamowienia extends Model
 {
     use HasFactory;
     protected $table = 'zamowienia';
-    /*
-     * Exact names from the ERD
-     */
     protected $fillable = ['ID_KLIENTA', 'ID_PRACOWNIKA', 'DATA_ZAMOWIENIA', 'STATUS'];
 
     public function klient()

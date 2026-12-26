@@ -3,10 +3,6 @@
 \*-----------------------------------*/
 
 :root {
-  /**
-     * colors
-     */
-
   --spanish-gray: hsl(0, 0%, 60%);
   --sonic-silver: hsl(0, 0%, 47%);
   --eerie-black: hsl(0, 0%, 13%);
@@ -18,10 +14,6 @@
   --cultured: hsl(0, 0%, 93%);
   --white: hsl(0, 100%, 100%);
   --onyx: hsl(0, 0%, 27%);
-
-  /**
-     * typography
-     */
 
   --fs-1: 1.563rem;
   --fs-2: 1.375rem;
@@ -41,23 +33,11 @@
   --weight-600: 600;
   --weight-700: 700;
 
-  /**
-     * border-radius
-     */
-
   --border-radius-md: 10px;
   --border-radius-sm: 5px;
 
-  /**
-     * transition 
-     */
-
   --transition-timing: 0.2s ease;
 }
-
-/*-----------------------------------*\
-    #RESET
-  \*-----------------------------------*/
 
 *,
 *::before,
@@ -130,10 +110,6 @@ body {
   background: var(--white);
 }
 
-/**
-   * scrollbar style
-   */
-
 body::-webkit-scrollbar {
   width: 15px;
 }
@@ -154,10 +130,6 @@ body::-webkit-scrollbar-thumb:hover {
   background: hsl(0, 0%, 70%);
 }
 
-/*-----------------------------------*\
-    #REUSED STYLE
-  \*-----------------------------------*/
-
 .container {
   padding: 0 15px;
 }
@@ -167,8 +139,8 @@ body::-webkit-scrollbar-thumb:hover {
 }
 
 .has-scrollbar::-webkit-scrollbar {
-  width: 12px; /* for vertical scroll */
-  height: 12px; /* for horizontal scroll */
+  width: 12px;
+  height: 12px;
 }
 
 .has-scrollbar::-webkit-scrollbar-thumb {
@@ -197,14 +169,6 @@ body::-webkit-scrollbar-thumb:hover {
   margin-bottom: 30px;
 }
 
-/*-----------------------------------*\
-    #MAIN
-  \*-----------------------------------*/
-
-/**
-   * overlay 
-   */
-
 .overlay {
   position: fixed;
   top: 0;
@@ -224,10 +188,6 @@ body::-webkit-scrollbar-thumb:hover {
   opacity: 1;
   pointer-events: all;
 }
-
-/**
-   * MODAL 
-   */
 
 .modal {
   position: fixed;
@@ -407,10 +367,6 @@ body::-webkit-scrollbar-thumb:hover {
   background: var(--salmon-pink);
 }
 
-/**
-   * NOTIFICATION TOAST 
-   */
-
 .notification-toast {
   position: fixed;
   bottom: 80px;
@@ -535,10 +491,6 @@ body::-webkit-scrollbar-thumb:hover {
   font-size: var(--fs-10);
   color: var(--sonic-silver);
 }
-
-/*-----------------------------------*\
-    #HEADER
-  \*-----------------------------------*/
 
 .header-top,
 .header-user-actions,
@@ -852,10 +804,6 @@ body::-webkit-scrollbar-thumb:hover {
   border-radius: var(--border-radius-md);
 }
 
-/*-----------------------------------*\
-    #SIDEBAR
-  \*-----------------------------------*/
-
 .sidebar {
   background: var(--white);
   position: fixed;
@@ -1108,10 +1056,6 @@ body::-webkit-scrollbar-thumb:hover {
   color: #000;
 }
 
-/*-----------------------------------*\
-    #CONTACT US
-  \*-----------------------------------*/
-
 .new-conti {
   display: flex;
   justify-content: space-around;
@@ -1265,10 +1209,6 @@ body::-webkit-scrollbar-thumb:hover {
   }
 }
 
-/*-----------------------------------*\
-    #TESTIMONIAL
-  \*-----------------------------------*/
-
 .testimonials-box {
   margin-bottom: 50px;
 }
@@ -1313,10 +1253,6 @@ body::-webkit-scrollbar-thumb:hover {
   color: var(--sonic-silver);
   font-size: var(--fs-7);
 }
-
-/*-----------------------------------*\
-    #CTA
-  \*-----------------------------------*/
 
 .cta-container {
   position: relative;
@@ -1390,10 +1326,6 @@ body::-webkit-scrollbar-thumb:hover {
   margin: auto;
 }
 
-/*-----------------------------------*\
-    #SERVICE
-  \*-----------------------------------*/
-
 .service-container {
   display: -webkit-box;
   display: -webkit-flex;
@@ -1458,10 +1390,6 @@ body::-webkit-scrollbar-thumb:hover {
   color: var(--sonic-silver);
   font-size: var(--fs-9);
 }
-
-/*-----------------------------------*\
-    #FOOTER
-  \*-----------------------------------*/
 
 footer {
   background: var(--eerie-black);
@@ -1535,10 +1463,6 @@ footer {
   width: 1px;
   height: 15px;
 }
-
-/**
-   * footer nav 
-   */
 
 .footer-nav {
   border-bottom: 1px solid var(--onyx);
@@ -1661,30 +1585,10 @@ footer {
   color: inherit;
 }
 
-/*-----------------------------------*\
-    #RESPONSIVE
-  \*-----------------------------------*/
-
-/**
-   * responsive larger than 480px screen
-   */
-
 @media (min-width: 480px) {
-  /**
-     * #CUSTOM PROPERTY
-     */
-
   :root {
-    /**
-       * typography 
-       */
-
     --fs-1: 1.875rem;
   }
-
-  /**
-     * #HEADER
-     */
 
   .header-top {
     display: block;
@@ -1718,10 +1622,6 @@ footer {
     border-top-right-radius: var(--border-radius-md);
   }
 
-  /**
-     * #CTA
-     */
-
   .cta-content {
     padding: 40px;
   }
@@ -1743,24 +1643,12 @@ footer {
     --fs-9: 1rem;
   }
 
-  /**
-     * #FOOTER
-     */
-
   .copyright {
     --fs-8: 0.875rem;
   }
 }
 
-/**
-   * responsive larger than 570px screen
-   */
-
 @media (min-width: 570px) {
-  /**
-     * #HEADER
-     */
-
   .header-top .container,
   .header-main .container {
     display: -webkit-box;
@@ -1816,52 +1704,24 @@ footer {
     min-width: 300px;
   }
 
-  /**
-     * #CTA
-     */
-
   .cta-container {
     aspect-ratio: 6 / 5;
   }
 }
 
-/**
-   * responsive larger than 768px screen
-   */
-
 @media (min-width: 768px) {
-  /**
-     * #CUSTOM PROPERTY
-     */
-
   :root {
-    /**
-       * typography 
-       */
-
     --fs-1: 2.375rem;
   }
-
-  /**
-     * #BASE 
-     */
 
   html {
     font-size: 17px;
   }
 
-  /**
-     * #REUSED STYLE 
-     */
-
   .container {
     max-width: 750px;
     margin: auto;
   }
-
-  /**
-     * #MODAL 
-     */
 
   .modal-content {
     display: -webkit-box;
@@ -1886,10 +1746,6 @@ footer {
     text-align: left;
   }
 
-  /**
-     * #HEADER 
-     */
-
   .header-main .container {
     gap: 80px;
   }
@@ -1900,10 +1756,6 @@ footer {
     -ms-flex-positive: 1;
     flex-grow: 1;
   }
-
-  /**
-     * #FOOTER 
-     */
 
   .footer-nav .container {
     display: -webkit-box;
@@ -1935,43 +1787,19 @@ footer {
   }
 }
 
-/**
-   * responsive larger than 1024px screen
-   */
-
 @media (min-width: 1024px) {
-  /**
-     * #CUSTOM PROPERTY
-     */
-
   :root {
-    /**
-       * typography 
-       */
-
     --fs-1: 2.625rem;
     --fs-2: 1.125rem;
   }
-
-  /**
-     * #REUSED STYLE 
-     */
 
   .container {
     max-width: 980px;
   }
 
-  /**
-     * #NOTIFICATION TOAST 
-     */
-
   .notification-toast {
     bottom: 30px;
   }
-
-  /**
-     * #HEADER 
-     */
 
   .header-social-container {
     display: -webkit-box;
@@ -2226,9 +2054,6 @@ footer {
   .mobile-bottom-navigation {
     display: none;
   }
-  /**
-     * #TESTIMONIALS, CTA & SERVICE 
-     */
 
   .testimonials-box {
     display: -webkit-box;
@@ -2276,10 +2101,6 @@ footer {
     min-width: 20%;
   }
 
-  /**
-     * #FOOTER
-     */
-
   .footer-nav-list {
     min-width: -webkit-calc(20% - 16px);
     min-width: calc(20% - 16px);
@@ -2296,30 +2117,14 @@ footer {
   }
 }
 
-/**
-   * responsive larger than 1200px screen
-   */
-
 @media (min-width: 1200px) {
-  /**
-     * #REUSED STYLE 
-     */
-
   .container {
     max-width: 1200px;
   }
 
-  /**
-     * #HEADER
-     */
-
   .desktop-menu-category-list {
     gap: 45px;
   }
-
-  /**
-     * #TESTIMONIALS, CTA, SERVICE
-     */
 
   .testimonial,
   .service {
@@ -2355,10 +2160,6 @@ footer {
     text-align: left;
   }
 
-  /**
-     * #BLOG
-     */
-
   .blog {
     margin-bottom: 50px;
   }
@@ -2367,10 +2168,6 @@ footer {
     min-width: -webkit-calc(25% - 22.5px);
     min-width: calc(25% - 22.5px);
   }
-
-  /**
-     * #FOOTER
-     */
 
   footer {
     padding-top: 50px;
@@ -2386,30 +2183,14 @@ footer {
   }
 }
 
-/**
-   * responsive larger than 1400px screen
-   */
-
 @media (min-width: 1400px) {
-  /**
-     * #BASE 
-     */
-
   html {
     font-size: 18px;
   }
 
-  /**
-     * #REUSED STYLE 
-     */
-
   .container {
     max-width: 1350px;
   }
-
-  /**
-     * #BANNER
-     */
 
   .slider-item {
     height: 450px;

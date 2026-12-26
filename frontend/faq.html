@@ -20,23 +20,13 @@
     <meta name="author" content="TechByte" />
     <meta name="copyright" content="TechByte" />
 
-    <!--
-    - favicon
-  -->
-
     <link
       rel="shortcut icon"
       href="assets/images/logo/Logo2.webp"
       type="image/x-icon" />
 
-    <!--
-    - custom css link
-  -->
     <link rel="stylesheet" href="assets/css/faqStyle.css" />
 
-    <!--
-    - google font link
-  -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -47,10 +37,6 @@
 
   <body>
     <div class="overlay" data-overlay></div>
-
-    <!--
-    - MODAL
-  -->
 
     <div class="modal" data-modal>
       <div class="modal-close-overlay" data-modal-overlay></div>
@@ -92,10 +78,6 @@
       </div>
     </div>
 
-    <!--
-    - NOTIFICATION TOAST
-  -->
-
     <div class="notification-toast" data-toast>
       <button class="toast-close-btn" data-toast-close>
         <ion-icon name="close-outline"></ion-icon>
@@ -117,10 +99,6 @@
         <p class="toast-meta"><time datetime="PT2M">2 Minutes</time> ago</p>
       </div>
     </div>
-
-    <!--
-    - HEADER
-  -->
 
     <header>
       <div class="header-top">
@@ -677,14 +655,7 @@
       </nav>
     </header>
 
-    <!--
-    - MAIN
-  -->
-
     <main>
-      <!--
-          - SIDEBAR
-        -->
       <div class="barside">
         <div class="sidebar has-scrollbar" data-mobile-menu="sidebar">
           <div class="sidebar-category">
@@ -1019,9 +990,6 @@
         </div>
       </div>
 
-      <!--
-            - FAQ
-          -->
           <div class="gpt-faq-container">
             <h1 class="gpt-faq-heading">Frequently Asked Questions</h1>
             <div class="gpt-accordion-item" id="gpt-faq-1">
@@ -1103,10 +1071,6 @@
           
         <div class="container">
           <div class="testimonials-box">
-            <!--
-            - TESTIMONIALS
-          -->
-
             <div class="testimonial">
               <h2 class="title">testimonial</h2>
 
@@ -1137,10 +1101,6 @@
               </div>
             </div>
 
-            <!--
-            - CTA
-          -->
-
             <div class="cta-container">
               <img
                 src="assets/images/banners/BannerComain2.webp"
@@ -1157,10 +1117,6 @@
                 <button class="cta-btn">Shop now</button>
               </a>
             </div>
-
-            <!--
-            - SERVICE
-          -->
 
             <div class="service">
               <h2 class="title">Our Services</h2>
@@ -1226,13 +1182,7 @@
         </div>
       </div>
 
-      <!--
-      - BLOG
-    --></main>
-
-    <!--
-    - FOOTER
-  -->
+      </main>
 
     <footer>
       <div class="footer-category">
@@ -1492,9 +1442,6 @@
       </div>
     </footer>
 
-    <!--
-    - custom js link
-  -->
     <script src="assets/js/script.js"></script>
     <script src="./assets/js/counterCart.js"></script>
     <script src="assets/js/changeTheLanguage.js"></script>
@@ -1510,15 +1457,9 @@
           if (content.style.display === 'block') {
             content.style.display = 'none';
           } else {
-            /*
-             * Collapse all first
-             */
             document.querySelectorAll('.gpt-accordion-content').forEach(item => {
               item.style.display = 'none';
             });
-            /*
-             * Expand the clicked item
-             */
             content.style.display = 'block';
           }
         });
@@ -1527,9 +1468,6 @@
 
     </script>
 
-    <!--
-    - ionicon link
-  -->
     <script
       type="module"
       src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>

@@ -29,7 +29,6 @@ class SearchController extends Controller
 
 
         $query = $request->input('query');
-        // Adjust this query according to your application's data model structure
         $products = Products::where('name', 'LIKE', "%{$query}%")
                             ->orWhere('description', 'LIKE', "%{$query}%")
                             ->get();

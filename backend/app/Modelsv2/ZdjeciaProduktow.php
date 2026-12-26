@@ -1,5 +1,8 @@
 <?php
 
+/* $fillable: ID_ZDJECIA is the auto-incrementing primary key, so it does not need to be in fillable
+   $timestamps: Product images have no timestamps of their own, unless you decide otherwise */
+
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Factories\HasFactory;
@@ -11,10 +14,6 @@ class ZdjeciaProduktow extends Model
     protected $table = 'zdjecia_produktow';
     protected $primaryKey = 'ID_ZDJECIA';
     
-    /*
-     * ID_ZDJECIA is the auto-incrementing primary key, so it does not need to be
-     * in fillable
-     */
     protected $fillable = ['ID_PRODUKTU', 'SCIEZKA'];
 
     public function produkt()
@@ -22,8 +21,5 @@ class ZdjeciaProduktow extends Model
         return $this->belongsTo(Produkty::class, 'ID_PRODUKTU');
     }
 
-    /*
-     * Product images have no timestamps of their own, unless you decide otherwise
-     */
     public $timestamps = false;
 }

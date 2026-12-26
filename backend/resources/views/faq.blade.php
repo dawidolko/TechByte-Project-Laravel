@@ -215,9 +215,6 @@
         </div>
       </div>
 
-      {{--
-        ! ! !SUBPAGE SECTION ! ! !
-      --}}
       <div class="gpt-faq-container">
         <h2 class="gpt-faq-heading">Frequently Asked Questions</h2>
         <div class="gpt-accordion-item" id="gpt-faq-1">
@@ -295,17 +292,9 @@
         </div>
         
       </div>
-         <!--
-        - TESTIMONIALS, CTA & SERVICE
-      -->
-  
       <div>
         <div class="container">
           <div class="testimonials-box">
-            <!--
-            - TESTIMONIALS
-          -->
-
             <div class="testimonial">
               <h2 class="title">testimonial</h2>
 
@@ -336,10 +325,6 @@
               </div>
             </div>
 
-            <!--
-            - CTA
-          -->
-
             <div class="cta-container">
               <img
                 src="{{ asset('storage/img/banners/BannerComain2.webp') }}"
@@ -356,10 +341,6 @@
                 <button class="cta-btn">Shop now</button>
               </a>
             </div>
-
-            <!--
-            - SERVICE
-          -->
 
             <div class="service">
               <h2 class="title">Our Services</h2>
@@ -428,9 +409,6 @@
     </main>
     @include('shared.footer')
 
-    <!--
-    - custom js link
-    -->
     <script src="{{ asset('js/script.js') }}"></script>
     <script src="{{ asset('js/counterCart.js') }}"></script>
     <script src="{{ asset('js/changeTheLanguage.js') }}"></script>

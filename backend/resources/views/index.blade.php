@@ -8,10 +8,6 @@
     @include('shared.navbar')
 
     <main>
-        <!--
-        - BANNER
-      -->
-  
         <div class="banner">
           <div class="container">
             <div class="slider-container has-scrollbar">
@@ -80,10 +76,6 @@
             </div>
           </div>
         </div>
-  
-        <!--
-        - CATEGORY
-      -->
   
         <div class="category">
           <div class="container">
@@ -240,16 +232,8 @@
           </div>
         </div>
   
-        <!--
-        - PRODUCT
-      -->
-  
         <div class="product-container">
           <div class="container">
-            <!--
-            - SIDEBAR
-          -->
-  
             <div class="sidebar has-scrollbar" data-mobile-menu>
               <div class="sidebar-category">
                 <div class="sidebar-top">
@@ -495,10 +479,6 @@
             </div>
   
             <div class="product-box">
-              <!--
-              - PRODUCT MINIMAL
-            -->
-  
               <div class="product-minimal">
                 <div class="product-showcase">
                   <h2 class="title">Computers</h2>
@@ -620,10 +600,6 @@
                   </div>
                 </div>
               </div>
-  
-              <!--
-              - PRODUCT FEATURED
-            -->
   
               <div class="product-featured">
                 <h2 class="title">Deal of the day</h2>
@@ -773,10 +749,6 @@
                 </div>
               </div>
   
-              <!--
-              - PRODUCT GRID
-            -->
-  
               <div id="imageOverlay" class="image-overlay" style="display: none">
                 <span class="close-btn">&times;</span>
                 <img class="overlay-image" src="" alt="Powiększone zdjęcie" />
@@ -864,17 +836,9 @@
         </div>
       </div>
   
-        <!--
-        - TESTIMONIALS, CTA & SERVICE
-      -->
-  
         <div>
           <div class="container">
             <div class="testimonials-box">
-              <!--
-              - TESTIMONIALS
-            -->
-  
               <div class="testimonial">
                 <h2 class="title">testimonial</h2>
   
@@ -905,10 +869,6 @@
                 </div>
               </div>
   
-              <!--
-              - CTA
-            -->
-  
               <div class="cta-container">
                 <img
                   src="{{ asset('storage/img/banners/BannerComain2.webp') }}"
@@ -925,10 +885,6 @@
                   <button class="cta-btn">Shop now</button>
                 </a>
               </div>
-  
-              <!--
-              - SERVICE
-            -->
   
               <div class="service">
                 <h2 class="title">Our Services</h2>
@@ -993,10 +949,6 @@
             </div>
           </div>
         </div>
-  
-        <!--
-        - BLOG
-      -->
   
         <div class="blog">
           <div class="container">
@@ -1107,9 +1059,6 @@
       </main>
 
     @include('shared.footer')
-        <!--
-        - custom js link
-        -->
         <script src="{{ asset('js/scriptIndex.js') }}"></script>
         <script src="{{ asset('js/photoIndex.js') }}"></script>
         <script src="{{ asset('js/rotationIndex.js') }}"></script>

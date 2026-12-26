@@ -3,10 +3,6 @@
 <div id="notification" style="display: none"></div>
 <div id="notification-box" style="display: none"></div>
 
-    <!--
-    - MODAL
-  -->
-
     <div class="modal" data-modal>
       <div class="modal-close-overlay" data-modal-overlay></div>
 
@@ -42,10 +38,6 @@
     </div>
     </div>
 
-    <!--
-    - NOTIFICATION TOAST
-  -->
-
     <div class="notification-toast" data-toast>
       <button class="toast-close-btn" data-toast-close>
         <ion-icon name="close-outline"></ion-icon>
@@ -67,10 +59,6 @@
         <p class="toast-meta"><time datetime="PT2M">2 Minutes</time> ago</p>
       </div>
     </div>
-
-    <!--
-    - HEADER
-  -->
 
     <header>
       <div class="header-top">

@@ -3,13 +3,13 @@
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Mail;
 
-// Set up Laravel environment
+/* Set up Laravel environment
+   Sleep for a while before checking the queue again */
 require __DIR__.'/../vendor/autoload.php';
 $app = require_once __DIR__.'/../bootstrap/app.php';
 $kernel = $app->make(Illuminate\Contracts\Console\Kernel::class);
 $kernel->bootstrap();
 
-// Define the queue name
 $queue_name = 'newsletter_queue';
 
 while (true) {
@@ -37,12 +37,10 @@ while (true) {
     if ($message) {
         $body = $message[0]->body;
 
-        // Send email
         Mail::raw($body, function ($msg) use ($body) {
             $msg->to('recipient@example.com')->subject('Newsletter Notification');
         });
     }
 
-    // Sleep for a while before checking the queue again
     sleep(5);
 }
