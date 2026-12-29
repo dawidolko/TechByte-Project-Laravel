@@ -2,6 +2,10 @@
 
 What changed for the people who use the project. Versions follow [SemVer](https://semver.org).
 
+## Unreleased
+
+- The repository no longer holds a `.env` file, and the `.env.example` files hold no passwords: set your own in a local `.env`.
+
 ## 3.3 (2026-12-26)
 
 Corrected prices and photos of products, and new pictures for shared links.

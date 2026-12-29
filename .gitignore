@@ -4,3 +4,7 @@
 
 # Secrets of the production stack. Template: .tools/docker/.env.example
 .tools/docker/.env
+
+# Local settings of the apps. Templates: the .env.example files
+.env
+!.env.example
